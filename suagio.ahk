@@ -128,9 +128,6 @@ if (tong >=40){
       IniWrite(phut+2, "setting.ini", "sua", "phut")
       break
     }
- } else {
-   MsgBox "lỗi khác"
-   break
- }
+ } else break
 }
 }
